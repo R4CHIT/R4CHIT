@@ -45,14 +45,14 @@
 |------------------|---------------------------------------------|-------------------------------|
 | **Dev-Connect**  | A mini social media app with profiles, likes & posts | `React`, `DRF`, `JWT`   |
 | **Message App**  | Real-time chat using Channels & WebSocket   | `Django`, `Channels`, `DRF`  |
-| **E-Commerce**   | Cart, checkout, products, and full backend  | `MERN` (MongoDB, Express, React, Node) |
+| **Phone-Bazar**  | Cart, checkout, products, and full backend  | `MERN` (MongoDB, Express, React, Node) |
 | **Portfolio**    | My personal dev site                        | `React`, `TailwindCSS`       |
 
 ---
 
 ## 🛠️ Currently Building
 
-> A **collaborative whiteboard** powered by WebSockets – real-time drawing, multi-user support, and some crazy canvas sync.
+> Naya-kaam
 
 ---
 
